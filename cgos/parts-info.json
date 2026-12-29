@@ -65,7 +65,7 @@
   },
   "CGBIO.CGP": {
    "title": "Biology",
-   "about": "Biology on HOME: AQA A-level (7402)",
+   "about": "Biology on HOME: AQA (7402), Edexcel Biology A (9BN0) and Biology B (9BI0)",
    "default": true,
    "required": false,
    "needs": [
@@ -79,7 +79,7 @@
   },
   "CGCHEM.CGP": {
    "title": "Chemistry",
-   "about": "Chemistry on HOME: AQA A-level (7405)",
+   "about": "Chemistry on HOME: AQA (7405) and Edexcel (9CH0)",
    "default": true,
    "required": false,
    "needs": [
@@ -93,7 +93,7 @@
   },
   "CGPHYS.CGP": {
    "title": "Physics",
-   "about": "Physics on HOME: AQA A-level (7408)",
+   "about": "Physics on HOME: AQA (7408) and Edexcel (9PH0)",
    "default": true,
    "required": false,
    "needs": [
@@ -284,7 +284,7 @@
   "CGNBIO.CGP": {
    "version": "1",
    "title": "Biology: notes",
-   "about": "Notes for AQA A-level Biology (7402), with the required practicals",
+   "about": "Notes for AQA (7402), Edexcel Biology A (9BN0) and Biology B (9BI0), with practical endorsement",
    "default": true,
    "required": false,
    "needs": [
@@ -293,13 +293,14 @@
    "subject": "biology",
    "level": "A-level",
    "boards": [
-    "aqa"
+    "aqa",
+    "edexcel"
    ]
   },
   "CGNCHEM.CGP": {
    "version": "1",
    "title": "Chemistry: notes",
-   "about": "Notes for AQA A-level Chemistry (7405), with the required practicals",
+   "about": "Notes for AQA (7405) and Edexcel Chemistry (9CH0), with practical endorsement",
    "default": true,
    "required": false,
    "needs": [
@@ -308,13 +309,14 @@
    "subject": "chemistry",
    "level": "A-level",
    "boards": [
-    "aqa"
+    "aqa",
+    "edexcel"
    ]
   },
   "CGNPHYS.CGP": {
    "version": "1",
    "title": "Physics: notes",
-   "about": "Notes for AQA A-level Physics (7408), with the required practicals",
+   "about": "Notes for AQA (7408) and Edexcel Physics (9PH0), with practical endorsement",
    "default": true,
    "required": false,
    "needs": [
@@ -323,7 +325,8 @@
    "subject": "physics",
    "level": "A-level",
    "boards": [
-    "aqa"
+    "aqa",
+    "edexcel"
    ]
   },
   "CGNCS.CGP": {
